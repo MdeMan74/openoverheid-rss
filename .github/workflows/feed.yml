@@ -1,0 +1,27 @@
+name: Feed bijwerken
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # elke dag om 05:17 UTC (06:17 of 07:17 Nederlandse tijd)
+  workflow_dispatch:        # ook met de hand te starten
+
+permissions:
+  contents: write
+
+jobs:
+  bijwerken:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Feeds maken
+        run: python3 maak_feed.py
+      - name: Wijzigingen opslaan
+        run: |
+          git config user.name "feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Feeds bijgewerkt"
+          git push

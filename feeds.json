@@ -1,0 +1,57 @@
+{
+  "altijd_uitsluiten": [
+    "uitstel beantwoording",
+    "uitstelbrief",
+    "mandaat",
+    "volmacht",
+    "machtiging"
+  ],
+  "feeds": [
+    {
+      "naam": "Open overheid - warmte",
+      "bestand": "warmte",
+      "termen": ["warmte", "geothermie", "aquathermie", "bodemenergie"]
+    },
+    {
+      "naam": "Open overheid - slim energiegebruik",
+      "bestand": "slim-gebruik",
+      "termen": ["energiebesparing", "energiehub", "energiesysteem", "slim laden", "slimme meter", "vraagsturing", "energiemanagement"]
+    },
+    {
+      "naam": "Open overheid - netten en smart grids",
+      "bestand": "netten",
+      "termen": ["netcongestie", "stroomnet", "elektriciteitsnet", "netcapaciteit", "transportcapaciteit", "netbeheer", "smart grid"]
+    },
+    {
+      "naam": "Open overheid - batterijen en opslag",
+      "bestand": "batterij",
+      "termen": ["batterij", "energieopslag"]
+    },
+    {
+      "naam": "Open overheid - wind",
+      "bestand": "wind",
+      "termen": ["windenergie", "windpark", "wind op zee", "windturbine"]
+    },
+    {
+      "naam": "Open overheid - zon",
+      "bestand": "zon",
+      "termen": ["zonne-energie", "zonnepanelen", "zonnepark", "salderingsregeling"]
+    },
+    {
+      "naam": "Open overheid - energielabels en eisen",
+      "bestand": "labels-eisen",
+      "termen": ["energielabel", "energieprestatie", "EPBD"]
+    },
+    {
+      "naam": "Open overheid - olie en gas",
+      "bestand": "olie-gas",
+      "termen": ["aardolie", "olie", "raffinaderij", "gas", "aardgas", "gaswinning", "LNG"],
+      "uitsluiten": ["scholier", "olieniveau", "olijf", "broeikasgas", "lachgas", "traangas", "uitlaatgas", "gasten", "gastouder", "gastvrij"]
+    },
+    {
+      "naam": "Open overheid - waterstof",
+      "bestand": "waterstof",
+      "termen": ["waterstof", "elektrolyse"]
+    }
+  ]
+}
